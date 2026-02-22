@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jarrett Hamlett | Baseball Analytics</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 40px; 
+            max-width: 800px;
+        }
+        h1 { color: #1a1a1a; }
+        a { color: #007acc; }
+    </style>
+</head>
+<body>
+
+<h1>Jarrett Hamlett</h1>
+<p><strong>Baseball Analytics | Predictive Modeling | Statcast Data</strong></p>
+
+<hr>
+
+<h2>About Me</h2>
+<p>
+I am a data analyst focused on applying advanced analytics to baseball decision-making.
+My work centers on Statcast data, player evaluation, and predictive modeling.
+</p>
+
+<h2>Projects</h2>
+<ul>
+    <li><a href="#">Expected Batting Average Model</a></li>
+    <li><a href="#">Pitch Arsenal Dashboard</a></li>
+</ul>
+
+<h2>Resume</h2>
+<p><a href="#">Download Resume</a></p>
+
+<h2>Contact</h2>
+<p>
+LinkedIn: <a href="#">Insert Link</a><br>
+Email: your@email.com
+</p>
+
+</body>
+</html>
